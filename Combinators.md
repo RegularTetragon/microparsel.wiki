@@ -4,7 +4,7 @@ Arguably the most important part of the library are parser combinators. Combinat
 ```lua
 P.try(parser : Parser)
 ```
-Some parsers, upon an erroneous state, will maintain their current location in the stream being parsed. Try, upon failure, will provide you with the same error message but will backtrack to the initial value of input upon parsing.
+Some parsers, upon an erroneous state, will maintain the location of the failure in the stream being parsed. Try, upon failure, will provide you with the same error message but will backtrack to the initial value of input upon parsing.
 
 # charPred
 ```lua
