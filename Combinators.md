@@ -1,4 +1,4 @@
-Arguably the most important part of the library are parser combinators. Combinator means different things in different contexts, but we're using it's intuitive definition, a function which combines two or more things!
+Arguably the most important part of the library are parser combinators. Combinator means different things in different contexts, but we're using it's intuitive definition, a function which combines two or more things into one thing (in this case, a thing is a parser)!
 
 # try
 ```lua
