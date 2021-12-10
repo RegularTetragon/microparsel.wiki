@@ -12,7 +12,7 @@ P.charPred(description: string, predicate: string -> bool)
 ```
 This parser consumes a single character, and succeeds depending on whether or not the predicate returns something truthy. It does not backtrack on its own.
 
-# Choice
+# choice
 ```lua
 P.choice(...: [Parser])
 a + b
@@ -40,13 +40,13 @@ P.sebBy1(separator: Parser, content: Parser)
 ```
 Like the previous example but at least one of `content` must be matched.
 
-# Optional
+# optional
 ```lua
 P.optional(parser: Parser, default: any)
 ```
 This parser *may* parse according to its first argument. If that fails, then instead no input is consumed, and `default` is provided as its result.
 
-# Sequence
+# sequence
 ```lua
 P.sequence(...: [Parser])
 a .. b
