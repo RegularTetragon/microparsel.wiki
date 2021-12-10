@@ -24,7 +24,7 @@ P.any
 ```
 This parser consumes any single character and returns it.
 
-
+## Match
 ```lua
 P.match(pattern: string)
 ```
