@@ -12,9 +12,10 @@ P.charPred(description: string, predicate: string -> bool)
 ```
 This parser consumes a single character, and succeeds depending on whether or not the predicate returns something truthy. It does not backtrack on its own.
 
-# choice
+# Choice
 ```lua
 P.choice(...: [Parser])
+a + b
 ```
 This parser sequentially tries parsers it is provided, and returns the result of the first one which succeeds. If none of them succeed, error information provided contains all of the errors produced by each parser.
 
@@ -38,3 +39,16 @@ This parses multiple `content`s into a list-like table, separated by the parser 
 P.sebBy1(separator: Parser, content: Parser)
 ```
 Like the previous example but at least one of `content` must be matched.
+
+# Optional
+```lua
+P.optional(parser: Parser, default: any)
+```
+This parser *may* parse according to its first argument. If that fails, then instead no input is consumed, and `default` is provided as its result.
+
+# Sequence
+```lua
+P.sequence(...: [Parser])
+a .. b
+```
+This parser combinator acts in order of the parsers given. The result is given as a list of what each parser returns. Should any of the parsers in the sequence fail, so will the entire parser.
